@@ -1,0 +1,50 @@
+/* ===== Profile Page Layout ===== */
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 140px);
+    background: #f4f6f8;
+}
+
+/* ===== Profile Card ===== */
+
+.profile-card {
+    background: white;
+    width: 380px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: left;
+}
+
+/* ===== Profile Text ===== */
+
+.profile-card p {
+    font-size: 18px;
+    margin: 14px 0;
+    color: #333;
+}
+
+.profile-card b {
+    color: #2c3e50;
+}
+
+/* ===== Logout Button ===== */
+
+.logout-btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #c0392b;
+}
